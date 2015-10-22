@@ -37,7 +37,9 @@ Puh. Eine ganze Menge! :wrench:
 
 ### Datenvisualisierung
 
-* [D3.js](http://d3js.org/): JavaScript-Bibliothek
+* [D3.js](http://d3js.org/): JavaScript-Bibliothek für 2D-Visualisierungen
+
+* [Three.js](http://threejs.org/) JavaScript-Bibliothek für 3D-Visualisierungen
 
 ### Geovisualisierung
 
