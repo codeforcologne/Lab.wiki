@@ -47,6 +47,8 @@ Puh. Eine ganze Menge! :wrench:
 
 * [QGIS](http://www.qgis.org/de/site/): Open Source GIS-Tool
 
+* [Mapbox](https://www.mapbox.com/): Kostenpflichtige Mapping-Tools, Lizenz vorhanden & nutzbar
+
 ### Hosting
 
 * [GitHub Pages](https://pages.github.com/): Perfekt für reines JavaScript
