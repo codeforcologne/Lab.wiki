@@ -1,0 +1,24 @@
+# OKLab Köln - FAQ
+
+## 1. Ich bin neu im OKLab, was nun?
+
+:heart:-lich Willkommen! Wir freuen uns, dass du da bist.
+Du kannst jetzt z.B. unserem [Slack-Channel](https://openknowledgegermany.slack.com/messages/cologne/) beitreten.
+
+Es gibt eine [Mailingliste](https://lists.okfn.org/mailman/listinfo/codeforde) von Code for Germany mit Informationen, die ganz Deutschland betreffen. Trag dich gerne ein!
+
+Du bist ProgrammiererIn? Schick doch einen [Pull-Request](https://github.com/okfde/codefor.de/blob/gh-pages/_labs/koeln.yml) mit deinem Namen und Kontaktdaten an die codefor.de-Webseite.
+
+## 2. Ich möchte gern an einem Projekt mitarbeiten. Wo finde ich ein passendes?
+
+Guck mal [hier](http://codefor.de/koeln/), welche Projekte noch laufen und aktuell Mitmacher suchen.
+
+[Hier](https://github.com/issues?q=user%3Acodeforcologne+is%3Aopen) findest du aktuelle Issues von uns auf GitHub.
+
+## 3. Ich möchte ein neues Projekt starten! Wo finde ich Daten?
+
+Super! Auf <http://offenedaten-koeln.de> gibt es offene Daten der Stadt Köln.
+
+Auf <https://politik-bei-uns.de> finden sich aus Ratsinformationsystemen befreite Daten, unter anderem auch aus Köln.
+
+Offene Daten NRW: <https://open.nrw/de/dat_kat>
