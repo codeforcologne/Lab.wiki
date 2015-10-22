@@ -61,6 +61,8 @@ Puh. Eine ganze Menge! :wrench:
 
 * [http://schoolofdata.org/handbook](School of Data Handbook): Daten sammeln, bereinigen, transformieren, analysieren und visualisieren
 
+* [awesome-endless-codeforall-list](https://github.com/RobTranquillo/awesome-endless-codeforall-list/blob/master/awesome-endless-codeforall-list): "This list should contain every tool and every communication platform that civic hackers worldwide use to work."
+
 ## 7. Welche Lizenz soll ich verwenden?
 
 Gute Frage! Es gibt einige Tools zum Finden der richtigen Lizenz: z.B. <http://choosealicense.com> oder <http://wiki.openmod-initiative.org/wiki/Choosing_a_license>
