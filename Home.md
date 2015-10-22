@@ -27,6 +27,6 @@ Offene Daten NRW: <https://open.nrw/de/dat_kat>
 
 Das nächste Treffen wird immer auf [unserer Meetup-Seite](http://www.meetup.com/de/OKLab-Koln-Meetup/) angekündigt. :date:
 
-## 4. Code for Germany? Was ist das eigentlich?
+## 5. Code for Germany? Was ist das eigentlich?
 
 [Hier](https://docs.google.com/document/d/11zGFROsyVcHeJDA0YKJZQRZjZfCN4V_uCnTbu4rYgHg/edit#) findest du ein README zu Code for Germany und den OKLabs.
