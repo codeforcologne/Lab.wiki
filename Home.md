@@ -46,3 +46,15 @@ Puh. Eine ganze Menge! :wrench:
 * [Leaflet](http://leafletjs.com/): JavaScript-Bibliothek. [Hier](https://github.com/marcel12bell/simple_leaflet_examples) gibt es ein paar einfache Beispiele von Marcel dazu.
 
 * [QGIS](http://www.qgis.org/de/site/): Open Source GIS-Tool
+
+### Hosting
+
+* [GitHub Pages](https://pages.github.com/) Perfekt für reines JavaScript
+
+* [Google Fusion Tables](https://support.google.com/fusiontables/answer/2571232) Daten in verschiedensten Formaten (spreadsheets, CSV, KML) hosten, visualisieren, mit SQL-Queries abfragen
+
+* [Parse.com](https://parse.com/) Ein Backend für Apps ohne eigene Server betreiben zu müssen
+
+# 7. Welche Lizenz soll ich verwenden?
+
+Gute Frage! Es gibt einige Tools zum Finden der richtigen Lizenz: z.B. <http://choosealicense.com> oder <http://wiki.openmod-initiative.org/wiki/Choosing_a_license>
