@@ -55,6 +55,6 @@ Puh. Eine ganze Menge! :wrench:
 
 * [Parse.com](https://parse.com/) Ein Backend für Apps ohne eigene Server betreiben zu müssen
 
-# 7. Welche Lizenz soll ich verwenden?
+## 7. Welche Lizenz soll ich verwenden?
 
 Gute Frage! Es gibt einige Tools zum Finden der richtigen Lizenz: z.B. <http://choosealicense.com> oder <http://wiki.openmod-initiative.org/wiki/Choosing_a_license>
