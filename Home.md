@@ -41,6 +41,6 @@ Puh. Eine ganze Menge! :wrench:
 
 ### Geovisualisierung
 
-*[Leaflet](http://leafletjs.com/): JavaScript-Bibliothek
+* [Leaflet](http://leafletjs.com/): JavaScript-Bibliothek. [Hier](https://github.com/marcel12bell/simple_leaflet_examples) gibt es ein paar einfache Beispiele von Marcel dazu.
 
 * [QGIS](http://www.qgis.org/de/site/): Open Source GIS-Tool
