@@ -39,7 +39,7 @@ Puh. Eine ganze Menge! :wrench:
 
 * [D3.js](http://d3js.org/): JavaScript-Bibliothek für 2D-Visualisierungen
 
-* [Three.js](http://threejs.org/) JavaScript-Bibliothek für 3D-Visualisierungen
+* [Three.js](http://threejs.org/): JavaScript-Bibliothek für 3D-Visualisierungen
 
 ### Geovisualisierung
 
@@ -49,11 +49,11 @@ Puh. Eine ganze Menge! :wrench:
 
 ### Hosting
 
-* [GitHub Pages](https://pages.github.com/) Perfekt für reines JavaScript
+* [GitHub Pages](https://pages.github.com/): Perfekt für reines JavaScript
 
-* [Google Fusion Tables](https://support.google.com/fusiontables/answer/2571232) Daten in verschiedensten Formaten (spreadsheets, CSV, KML) hosten, visualisieren, mit SQL-Queries abfragen
+* [Google Fusion Tables](https://support.google.com/fusiontables/answer/2571232): Daten in verschiedensten Formaten (spreadsheets, CSV, KML) hosten, visualisieren, mit SQL-Queries abfragen
 
-* [Parse.com](https://parse.com/) Ein Backend für Apps ohne eigene Server betreiben zu müssen
+* [Parse.com](https://parse.com/): Ein Backend für Apps ohne eigene Server betreiben zu müssen
 
 ## 7. Welche Lizenz soll ich verwenden?
 
