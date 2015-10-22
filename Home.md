@@ -9,13 +9,21 @@ Es gibt eine [Mailingliste](https://lists.okfn.org/mailman/listinfo/codeforde) v
 
 Du bist ProgrammiererIn? Schick doch einen [Pull-Request](https://github.com/okfde/codefor.de/blob/gh-pages/_labs/koeln.yml) mit deinem Namen und Kontaktdaten an die codefor.de-Webseite.
 
-## 2. Ich möchte gern an einem Projekt mitarbeiten. Wo finde ich ein passendes?
+## 2. Wann ist das nächste Treffen?
+
+Das nächste Treffen wird immer auf [unserer Meetup-Seite](http://www.meetup.com/de/OKLab-Koln-Meetup/) angekündigt. :date:
+
+## 3. Code for Germany? Was ist das eigentlich?
+
+[Hier](https://docs.google.com/document/d/11zGFROsyVcHeJDA0YKJZQRZjZfCN4V_uCnTbu4rYgHg/edit#) findest du ein README zu Code for Germany und den OKLabs.
+
+## 4. Ich möchte gern an einem Projekt mitarbeiten. Wo finde ich ein passendes?
 
 Guck mal [hier](http://codefor.de/koeln/), welche Projekte noch laufen und aktuell Mitmacher suchen.
 
 [Hier](https://github.com/issues?q=user%3Acodeforcologne+is%3Aopen) findest du aktuelle Issues von uns auf GitHub.
 
-## 3. Ich möchte ein neues Projekt starten! Wo finde ich Daten?
+## 5. Ich möchte ein neues Projekt starten! Wo finde ich Daten?
 
 Super! Auf <http://offenedaten-koeln.de> gibt es offene Daten der Stadt Köln.
 
@@ -23,10 +31,16 @@ Auf <https://politik-bei-uns.de> finden sich aus Ratsinformationsystemen befreit
 
 Offene Daten NRW: <https://open.nrw/de/dat_kat>
 
-## 4. Wann ist das nächste Treffen?
+## 6. Welche Tools kann ich benutzen?
 
-Das nächste Treffen wird immer auf [unserer Meetup-Seite](http://www.meetup.com/de/OKLab-Koln-Meetup/) angekündigt. :date:
+Puh. Eine ganze Menge! :wrench:
 
-## 5. Code for Germany? Was ist das eigentlich?
+### Datenvisualisierung
 
-[Hier](https://docs.google.com/document/d/11zGFROsyVcHeJDA0YKJZQRZjZfCN4V_uCnTbu4rYgHg/edit#) findest du ein README zu Code for Germany und den OKLabs.
+* [D3.js](http://d3js.org/): JavaScript-Bibliothek
+
+### Geovisualisierung
+
+*[Leaflet](http://leafletjs.com/): JavaScript-Bibliothek
+
+* [QGIS](http://www.qgis.org/de/site/): Open Source GIS-Tool
