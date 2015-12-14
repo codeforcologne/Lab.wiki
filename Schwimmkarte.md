@@ -1,5 +1,6 @@
 Schwimmbäder: 
 https://www.koelnbaeder.de/home.html
+
 Dazu nicht städtische Bäder, Lernschwimmbäder, Therapiebäder 
 
 - Standort (Lat/Long)
