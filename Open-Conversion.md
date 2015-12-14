@@ -1,5 +1,5 @@
 ## Motivation
-Unterschiedliche Datenformate sind die Regel. Soll eine App die Grenzen von Kommunen oder gar Ländern überwinden, muss sich der Entwickler irgendwann die Frage stellen, wie sie oder er die unterschiedlichen Datensätze mit unterschiedlicher Syntax, Struktur und Semantik in ein gemeinsames Format zusammenbringt. Das gemeinsame Format kann am Ende nur der kleinste gemeinsame Nenner, zu unterschiedlich sind die Ansprüche der verschiedenen Datenanbieter. 
+Unterschiedliche Datenformate sind die Regel. Soll eine App die Grenzen von Kommunen oder gar Ländern überwinden, muss sich der Entwickler irgendwann die Frage stellen, wie sie oder er die unterschiedlichen Datensätze mit unterschiedlicher Syntax, Struktur und Semantik in ein gemeinsames Format zusammenbringt. Das gemeinsame Format kann am Ende nur der kleinste gemeinsame Nenner sein, zu unterschiedlich sind die Ansprüche der verschiedenen Datenanbieter. 
 
 Sich einigen auf einen gemeinsamen Standard wäre die beste Lösung. Aber praktisch funktioniert das nicht. Einzelne Kommune haben keine Interesse daran, einen über viele Jahre gewachsenes und etabliertes Format zu ändern. Und jede Kommune hat ihre eigenen Anforderungen an Umfang des Datensatzes, das Dateiformat, oder die Datentypen der einzelnen Felder. 
 
