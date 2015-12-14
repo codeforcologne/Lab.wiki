@@ -1,0 +1,7 @@
+**Motivation**
+Unterschiedliche Datenformate sind die Regel. Soll eine App die Grenzen von Kommunen oder gar Ländern überwinden, muss sich der Entwickler irgendwann die Frage stellen, wie sie oder er die unterschiedlichen Datensätze mit unterschiedlicher Syntax, Struktur und Semantik in ein gemeinsames Format zusammenbringt. Das gemeinsame Format kann am Ende nur der kleinste gemeinsame Nenner, zu unterschiedlich sind die Ansprüche der verschiedenen Datenanbieter. 
+
+Sich einigen auf einen gemeinsamen Standard wäre die beste Lösung. Aber praktisch funktioniert das nicht. Einzelne Kommune haben keine Interesse daran, einen über viele Jahre gewachsenes und etabliertes Format zu ändern. Und jede Kommune hat ihre eigenen Anforderungen an Umfang des Datensatzes, das Dateiformat, oder die Datentypen der einzelnen Felder. 
+
+**Vorschlag**
+Warum sich einigen? Jeder macht sein eigenes Ding. Jeder schreibt seine eigene App, und konvertiert Datensätze in sein eigenes Format. Aber macht das eigene Format öffentlich. Vielleicht gibt es jemand, der dein Format für seine App nutzen mag. Dein Skript in Javascript oder Python stellst du, zusammen mit einer URL zu dem Original-Datensatz, uns online zu Verfügung. Wir bauen daraus einen Service, du bekommst eine eindeutige URL. Diese kannst du, und alle anderen, nutzen, um den konvertierten Datensatz abzurufen. 
