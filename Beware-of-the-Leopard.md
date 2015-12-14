@@ -2,7 +2,7 @@
 
 _~ Douglas Adams, The Hitchhiker's Guide to the Galaxy_
 
-## Problem: 
+## Problem 
 Ich möchte mitbekommen, was in meiner Nachbarschaft passiert. Eine neue Umgehungsstraße? Wird mein Haus abgerissen? :scream: 
 
 Sollen die Bäume gefällt oder die Bushaltestellen verlegt werden?
