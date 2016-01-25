@@ -12,3 +12,6 @@ Der Open Data Day 2016 findet am 05.03.2016 statt. Zusammen mit der Stadt Köln 
 
 ## Technische Notwendigkeiten und Möglichkeiten
 - Open Data auf dem Raspberry Pi; Datenbanken, Laufzeitumgebungen, Umsetzung: Wolfram
+
+## Köln-API
+- http://www.koelnapi.de/
