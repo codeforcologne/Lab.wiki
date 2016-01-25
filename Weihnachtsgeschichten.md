@@ -6,3 +6,4 @@ In den Weihnachtsgeschichten sammeln wir Ideen, Geschichten oder Stories, die wi
 * [KVB Fahrräder](https://github.com/codeforcologne/FAQ/wiki/KVB-Fahrr%C3%A4der)
 * [Open Conversion](https://github.com/codeforcologne/FAQ/wiki/Open-Conversion)
 * [iLikeAmpels](https://github.com/codeforcologne/FAQ/wiki/iLikeAmpels)
+* [Beware of the Leopard](https://github.com/codeforcologne/FAQ/wiki/Beware-of-the-Leopard)
