@@ -5,6 +5,7 @@ Der Open Data Day 2016 findet am 05.03.2016 statt. Zusammen mit der Stadt Köln 
 #Ideen
 
 ## Vorstellung von Entwicklungen des OK Lab Köln
-- https://github.com/codeforcologne/FAQ/wiki/KVB-Fahrr%C3%A4der
+- [KVB-Fahrräder in Köln](https://github.com/codeforcologne/FAQ/wiki/KVB-Fahrr%C3%A4der): Wolfram
 
 ## Technische Notwendigkeiten und Möglichkeiten
+- Open Data auf dem Raspberry Pi; Datenbanken, Laufzeitumgebungen, Umsetzung: Wolfram
