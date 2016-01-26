@@ -32,7 +32,8 @@ Datum: 09.04. - 10.04.2016
 Ort: Moers
 
 Link: 
-- [http://hackday.moers.de/](Hackday Niederrhein)
+- [Hackday Niederrhein](http://hackday.moers.de/)
+- [unserpad - Der 2. Hackday am Niederrhein](http://unserpad.de/p/Hackday_Moers)
 
 Hashtag: 
 - [#ODDMO16](https://twitter.com/hashtag/ODDMO16?src=hash)
