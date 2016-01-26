@@ -27,9 +27,11 @@ Hashtag:
 - [#odd16](https://twitter.com/hashtag/odd16?src=hash)
 
 ## Hackday 2016
-Datum: 09.04. - 10.04.2016
+Datum:
+- Sa, 09.04.2015: 10:00 - 20:00 Uhr
+- So, 10.04.2015: 10:00 - 16:00 Uhr
 
-Ort: Moers
+Ort: Moers, Rathaus
 
 Link: 
 - [Hackday Niederrhein](http://hackday.moers.de/)
