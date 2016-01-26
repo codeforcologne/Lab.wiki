@@ -9,6 +9,7 @@ Link:
 - https://land.nrw/de/pressemitteilung/hack-fuer-deine-bildung
 - [#EdchatDE Special „Lernen im Digitalen Wandel“](https://www.youtube.com/watch?v=HMq_kR0MfFw)
 - [bildung 4.0 - Lernen im digitalen Wandel](https://www.bildungviernull.nrw/)
+- [Das ist die größte Herausforderung der Digitalisierung; www.faz.net; 24.01.2016](http://www.faz.net/aktuell/wirtschaft/weltwirtschaftsforum/weltwirtschaftsforum-in-davos-das-ist-die-groesste-herausforderung-der-digitalisierung-14031777.html?GEPC=s3)
 
 Hashtag: 
 - [#NRWHackathon](https://twitter.com/hashtag/NRWHackathon?src=hash)
