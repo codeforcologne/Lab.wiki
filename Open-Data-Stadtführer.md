@@ -6,7 +6,11 @@ Als Datenquellen sollen sowohl die Daten des Datenportals [Offene Daten Köln](h
 
 ## Verwendung
 
-Es handelt sich um eine Webapplikation, die somit sowohl auf Smartphones, als auch Tablets und Desktop PC verwendet werden kann. Mit dem initialen Start wird der Standort des Benutzers automatisch ermittelt und auf der Karte angzeigt. Die Karte zeit weiterhin POIs in direkter Umgebung. Die Karte zeigt immer POIs an. 
+Es handelt sich um eine Webapplikation, die somit sowohl auf Smartphones, als auch Tablets und Desktop PC verwendet werden kann. Mit dem initialen Start wird der Standort des Benutzers automatisch ermittelt und auf der Karte angzeigt. Die Karte zeigt weiterhin POIs in direkter Umgebung. Die Karte zoomt soweit raus oder rein, sodass neben dem eigenen Standort immer umliegende POIs angezeigt werden. 
+
+Mit Klick auf den aktuellen Standort öffnet ein Dialog, der Informationen Standpunkt anzeigt. Liegen mehr als eine Information vor, kann durch die Informationen durchgeblättet werden. Sind externe Informationen vorhanden, kann der per Link dorthin navigiert werden. 
+
+Mit Klick auf den einen umliegenden POI werden Informationen hierzu zur Verfügung gestellt und eine Routenführung vorgeschlagen.
 
 ## Datenquellen
 - [Offene Daten Köln](http://offenedaten-koeln.de/)
