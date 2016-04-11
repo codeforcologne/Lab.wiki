@@ -8,3 +8,6 @@ Als Datenquellen sollen sowohl die Daten des Datenportals [Offene Daten Köln](h
 - [Offene Daten Köln](http://offenedaten-koeln.de/)
 - [Open Street Map](http://www.openstreetmap.de/)
 - [Wikipedia](https://de.wikipedia.org/wiki/Wikipedia:Hauptseite)
+
+## Architektur
+Die Anwendung soll so gestaltet werden, dass zusätzliche Informationen ohne großen Aufwand eingefügt werden können.
