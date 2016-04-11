@@ -4,6 +4,10 @@ Der Open Data Stadtführer ermöglicht es, die Stadt Köln anhand Offener Daten 
 
 Als Datenquellen sollen sowohl die Daten des Datenportals [Offene Daten Köln](http://offenedaten-koeln.de/), als auch Informationen aus [Open Street Map](http://www.openstreetmap.de/) und [Wikipedia](https://de.wikipedia.org/wiki/Wikipedia:Hauptseite) verwendet werden. In weiteren Schritten können weiter Informtionen aus Social Media Quellen verarbeitet werden. 
 
+## Verwendung
+
+Es handelt sich um eine Webapplikation, die somit sowohl auf Smartphones, als auch Tablets und Desktop PC verwendet werden kann. Mit dem initialen Start wird der Standort des Benutzers automatisch ermittelt und auf der Karte angzeigt. Die Karte zeit weiterhin POIs in direkter Umgebung. Die Karte zeigt immer POIs an. 
+
 ## Datenquellen
 - [Offene Daten Köln](http://offenedaten-koeln.de/)
 - [Open Street Map](http://www.openstreetmap.de/)
