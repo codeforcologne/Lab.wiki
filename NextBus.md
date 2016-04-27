@@ -1,6 +1,6 @@
 #NextBus
 
-Die Webapplikation NextBus stellt die nächst vorhandenen Bustationen und die aktuell abfahrenden Busse dar. Dafür werden zunächst alle Bus-Haltestellen auf einer Karte angezeigt. Wenn weit genug hineingezoomt, wird an jeder sichtbaren Haltestelle die nächsten Abfahrtszeiten angezeigt. Auf diese Weise kann auf einen Blick ermittelt werden, ob es sich z.B. noch lohnt einen Spaziergang zur übernächsten Busstation zu machen, oder ob es besser ist auf den Bus zu warten.
+Die Webapplikation NextBus stellt die nächsten Bustationen und die aktuell abfahrenden Busse dar. Dafür werden zunächst alle Bus-Haltestellen auf einer Karte angezeigt. Wenn weit genug hineingezoomt, wird an jeder sichtbaren Haltestelle die nächsten Abfahrtszeiten angezeigt. Auf diese Weise kann auf einen Blick ermittelt werden, ob es sich z.B. noch lohnt einen Spaziergang zur übernächsten Busstation zu machen, oder ob es besser ist auf den Bus zu warten.
 
 Zur Ermittlung der Wartezeiten werden die Informationen, die über http://www.kvb-koeln.de/generator/index.html gefunden werden können verarbeitet.
 
