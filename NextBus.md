@@ -4,4 +4,6 @@ Die Webapplikation NextBus stellt die nächst vorhandenen Bustationen und die ak
 
 Zur Ermittlung der Wartezeiten werden die Informationen, die über http://www.kvb-koeln.de/generator/index.html gefunden werden können verarbeitet.
 
-In einer weiteren Ausbaustufe wird der Verlauf von Buslinien auf der Karte angezeigt. Version 3 ermöglicht es darüber hinaus, ausgehen vom aktuellen Standpunkt eine Fussgänger Navigation zu den nächsten Busstationen durchzuführen, die es erlaubt, die benötigte Strecke und Zeit besser abzuschätzen. Hierfür wird die Software https://graphhopper.com/index_de.html verwendet.
+Die Version 2 zeigt den Verlauf der Buslinien auf der Karte an. Damit die Linien nicht übereinander liegen, wird das Plugin [Leaflet.PolylineOffset](https://github.com/bbecquet/Leaflet.PolylineOffset) verwendet.
+
+Version 3 ermöglicht es darüber hinaus, ausgehend vom aktuellen Standpunkt eine Fussgänger Navigation zu den nächsten Busstationen durchzuführen. Damit wird die Abschätzung für die benötigte Zeit und Strecke vereinfacht. Hierfür wird die Software https://graphhopper.com/index_de.html verwendet.
