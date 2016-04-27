@@ -26,4 +26,4 @@ Mit Klick auf den einen umliegenden POI werden Informationen hierzu zur Verfügu
 - etc.
 
 ## Architektur
-Die Anwendung soll so gestaltet werden, dass zusätzliche Informationen ohne großen Aufwand eingefügt werden können. Somit
+Die Anwendung soll so gestaltet werden, dass zusätzliche Informationen ohne großen Aufwand eingefügt werden können. Hierbie soll die Software [hystrix](https://github.com/Netflix/Hystrix) zum Einsatz kommen (vgl. auch [“Jeder Entwickler sollte sich mit Frameworks wie Hystrix und Resilience-Pattern beschäftigen”](https://jaxenter.de/jeder-entwickler-sollte-sich-mit-frameworks-wie-hystrix-und-resilience-pattern-beschaeftigen-38775))
