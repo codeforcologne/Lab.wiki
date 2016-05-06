@@ -1,6 +1,6 @@
 #Status
 
-Entwicklung ruht
+Entwicklung begonnen; Entwicklung ruht
 
 #Idee
 
