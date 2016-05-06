@@ -1,0 +1,26 @@
+#NextBusCologne
+
+## Übersicht
+
+Die Webapplikation NextBus stellt die nächsten Bustationen und die aktuell abfahrenden Busse dar. Dafür werden zunächst alle Bus-Haltestellen auf einer Karte angezeigt. Wenn weit genug hineingezoomt, wird an jeder sichtbaren Haltestelle die nächsten Abfahrtszeiten angezeigt. Auf diese Weise kann auf einen Blick ermittelt werden, ob es sich z.B. noch lohnt einen Spaziergang zur übernächsten Busstation zu machen, oder ob es besser ist auf den Bus zu warten.
+
+Zur Ermittlung der Wartezeiten werden die Informationen, die über http://www.kvb-koeln.de/generator/index.html gefunden werden können verarbeitet.
+
+Die Version 2 zeigt den Verlauf der Buslinien auf der Karte an. Damit die Linien nicht übereinander liegen, wird das Plugin [Leaflet.PolylineOffset](https://github.com/bbecquet/Leaflet.PolylineOffset) verwendet.
+
+Version 3 ermöglicht es darüber hinaus, ausgehend vom aktuellen Standpunkt eine Fussgänger Navigation zu den nächsten Busstationen durchzuführen. Damit wird die Abschätzung für die benötigte Zeit und Strecke vereinfacht. Hierfür wird die Software https://graphhopper.com/index_de.html verwendet.
+
+## Entwicklungspfad
+
+### Version 1
+
+Zunächst wird die Web-Oberfläche eingerichtet. Hier sollen zunächst alle Haltestellen eingeblendet werden. Die Haltestellen werden mit einem gesonderten Service (NextBusHaltestelle) ausgeliefert. Die erste Version wandelt eine csv-Datei in ein passendes geoJson um. Auf der Oberfläche werden immer alle Stationen angezeigt. Ab Zoom-Level 16 werden die Stationen geclustert. Mit Klick auf einen Punkt, wird der Name der Station angezeigt.
+
+### Version 1.1
+
+Weiterhin werden immer alle Haltestellen dargestellt. Mit Klick auf eine Haltestelle sollen werden die nächsten Abfahrtszeiten angezeigt. Hierfür wird ein neuer Service erstellt: Er vermittelt die Abfahrtsinformation und wandelt sie in eine json-Struktur, die auf der Webseite anzeigt werden kann.
+
+### Version 1.2 
+
+Es werden nur noch die Haltestelle angezeigt, die im Bereich des Betrachters liegen. Hierfür müssen alle Haltestellen in einer PostgreSQL/ PostGis abgespeichert werden. Die Abfrage erfolgt nun mit einem Zentrumswert. Es werden auf der Datenbank die nächsten Haltestellen ermittelt. Sie werden als geoJson ausgeliefert. Die Anzeige zoomt nun automatisch so, dass die nächsten Haltestellen in jedem Fall eingeblendet werden.
+
