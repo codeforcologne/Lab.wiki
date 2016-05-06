@@ -14,13 +14,18 @@ Version 3 ermöglicht es darüber hinaus, ausgehend vom aktuellen Standpunkt ein
 
 ### Version 1
 
-Zunächst wird die Web-Oberfläche eingerichtet. Hier sollen zunächst alle Haltestellen eingeblendet werden. Die Haltestellen werden mit einem gesonderten Service (NextBusHaltestelle) ausgeliefert. Die erste Version wandelt eine csv-Datei in ein passendes geoJson um. Auf der Oberfläche werden immer alle Stationen angezeigt. Ab Zoom-Level 16 werden die Stationen geclustert. Mit Klick auf einen Punkt, wird der Name der Station angezeigt.
+Zunächst wird die Web-Oberfläche eingerichtet. Hier sollen zunächst alle Haltestellen eingeblendet werden. Die Haltestellen werden mit einem gesonderten Service (NextBusHaltestelle) ausgeliefert. Die erste Version wandelt eine csv-Datei in ein passendes geoJson um. Auf der Oberfläche werden immer alle Stationen angezeigt. Ab Zoom-Level 16 werden die Stationen geclustert. Mit Klick auf einen Punkt, wird der Name der Station angezeigt. 
+
+Es gibt eine Möglichkeit per Klick den Standort zu bestimmen. Es existiert aber auch eine Suche, die die Haltestellen nach Eingabe einer Zeichenkette auffindbar machen.
 
 ### Version 1.1
 
-Weiterhin werden immer alle Haltestellen dargestellt. Mit Klick auf eine Haltestelle sollen werden die nächsten Abfahrtszeiten angezeigt. Hierfür wird ein neuer Service erstellt: Er vermittelt die Abfahrtsinformation und wandelt sie in eine json-Struktur, die auf der Webseite anzeigt werden kann.
+Weiterhin werden immer alle Haltestellen dargestellt. Mit Klick auf eine Haltestelle werden die nächsten Abfahrtszeiten angezeigt. Hierfür wird ein neuer Service erstellt: Er vermittelt die Abfahrtsinformation mit Hilfe von [KVB](http://www.kvb-koeln.de/generator/index.html) und wandelt sie in eine json-Struktur, die auf der Webseite anzeigt werden kann.
 
 ### Version 1.2 
 
-Es werden nur noch die Haltestelle angezeigt, die im Bereich des Betrachters liegen. Hierfür müssen alle Haltestellen in einer PostgreSQL/ PostGis abgespeichert werden. Die Abfrage erfolgt nun mit einem Zentrumswert. Es werden auf der Datenbank die nächsten Haltestellen ermittelt. Sie werden als geoJson ausgeliefert. Die Anzeige zoomt nun automatisch so, dass die nächsten Haltestellen in jedem Fall eingeblendet werden.
+Es werden nur noch die Haltestelle angezeigt, die im Bereich des Betrachters liegen. Hierfür müssen alle Haltestellen in einer PostgreSQL/ PostGis abgespeichert werden. Die Abfrage erfolgt nun mit einem Zentrumswert, der sich aus der Webanwendung ergibt. Es werden auf der Datenbank die nächsten Haltestellen ermittelt. Sie werden als geoJson ausgeliefert. Die Anzeige zoomt nun automatisch so, dass die nächsten Haltestellen in jedem Fall eingeblendet werden. Mit Klick auf einen Haltestelle werden wieder die Abfahrtsinformatinen dargestellt.
 
+### Version 1.4
+
+Zum Punkt wird die Adresse hinzugefügt. Dies gilt sowohl für den aktuellen Standpunkt, als auch für die POI. Es wird ein Link zur Verfügung gestellt, der auf einem Smartphone zur installierten Karten/ Routing - App weiterleitet.
