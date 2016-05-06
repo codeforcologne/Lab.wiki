@@ -18,14 +18,26 @@ Zunächst wird die Web-Oberfläche eingerichtet. Hier sollen zunächst alle Halt
 
 Es gibt eine Möglichkeit per Klick den Standort zu bestimmen. Es existiert aber auch eine Suche, die die Haltestellen nach Eingabe einer Zeichenkette auffindbar machen.
 
-### Version 1.1
+#### Version 1.1
 
 Weiterhin werden immer alle Haltestellen dargestellt. Mit Klick auf eine Haltestelle werden die nächsten Abfahrtszeiten angezeigt. Hierfür wird ein neuer Service erstellt: Er vermittelt die Abfahrtsinformation mit Hilfe von [KVB](http://www.kvb-koeln.de/generator/index.html) und wandelt sie in eine json-Struktur, die auf der Webseite anzeigt werden kann.
 
-### Version 1.2 
+#### Version 1.2 
 
 Es werden nur noch die Haltestelle angezeigt, die im Bereich des Betrachters liegen. Hierfür müssen alle Haltestellen in einer PostgreSQL/ PostGis abgespeichert werden. Die Abfrage erfolgt nun mit einem Zentrumswert, der sich aus der Webanwendung ergibt. Es werden auf der Datenbank die nächsten Haltestellen ermittelt. Sie werden als geoJson ausgeliefert. Die Anzeige zoomt nun automatisch so, dass die nächsten Haltestellen in jedem Fall eingeblendet werden. Mit Klick auf einen Haltestelle werden wieder die Abfahrtsinformatinen dargestellt.
 
-### Version 1.4
+#### Version 1.4
 
 Zum Punkt wird die Adresse hinzugefügt. Dies gilt sowohl für den aktuellen Standpunkt, als auch für die POI. Es wird ein Link zur Verfügung gestellt, der auf einem Smartphone zur installierten Karten/ Routing - App weiterleitet.
+
+### Version 2
+
+Es muss ein Service eingerichtet werden, der die Buslinien anzeigt. Dabei wird jede Buslinie in einer eigenen Farbe angezeigt. Die Buslinien verlaufen stets entlang der Fahrtwege. Es werden immer alle Buslinien angezeigt. 
+
+#### Version 2.1
+
+Es werden nur noch die Buslinien angezeigt, die auch konkret sichbar sind.
+
+### Version 3
+
+Es werden weiterhin die nächsten Busstationen angezeigt. Mit der Anzeige der nächsten Busstationen wird ein Fussgänger Routing vom aktuellen Standpunkt aus durchgeführt. Die dabei ermittelten Wegezeiten, werden mit den nächsten Abfahrtszeitpunkten abgeglichen. Dadurch kann angezeigt werden, ob eine Bushaltestelle erreicht werden, z.B. bevor der gewünschte Bus abgefahren ist. 
