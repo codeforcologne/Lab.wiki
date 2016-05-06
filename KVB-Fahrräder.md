@@ -10,4 +10,4 @@ Dieses Projekt befindet sich in der Entwicklung. Ein guter Einstiegspunkt ist im
 
 ## Screenshot
 
-![KvbRadKöln](https://pbs.twimg.com/media/Cf6S1WvWQAA80wv.jpg)
+![KvbRadKöln](https://pbs.twimg.com/media/Chq3IKPUoAIUYe8.jpg)
