@@ -16,6 +16,10 @@ Zunächst werden die verfügbaren Informationen auf einer Karte dargestellt. Dab
 
 Die verfügbaren Informationen bzgl. der Öffnungszeiten werden, soweit vorhanden ausgewertet und mit unterschiedlichen eingefärbten Markern dargestellt. Die dafür notwendige Technologie kann von [Wo ist Markt in Köln](https://wo-ist-markt.de/#köln) übernommen werden. 
 
+### Version 1.2
+
+Es ist möglich nach vorhandenen Toiletten zu suchen.
+
 ## Version 2
 
 Es ist möglich, zeitgesteuert saisonal zur Verfügung stehende Toiletten einzubinden. Wenn Informationen zu Öffnungszeiten vorliegen, werden diese wie in Version 1.1 berücksichtigt.
