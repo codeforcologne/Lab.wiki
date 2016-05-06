@@ -1,4 +1,8 @@
-### iLikeAmpels
+#Status
+
+Idee
+
+#Überblick
 
 Die Applikation iLikeAmpels ermöglicht es die Ampeln in Köln zu bewerten. Dafür werden alle [Ampelanlagen in Köln](http://www.offenedaten-koeln.de/dataset/ampelanlagen-k%C3%B6ln-gk) auf einer Karte angezeigt. Befindet man sich in der Nähe einer Ampel werden auf der Oberfläche ein grüner und ein roter Button angezeigt. Durch betätigen des grünen Buttons wird eine eher positive Haltung der Ampel gegenüber verzeichnet und durch Betätigen des roten Buttons eine eher negative. 
 
