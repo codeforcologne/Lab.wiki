@@ -43,3 +43,7 @@ Die Benutzung der App wird anonymisiert protokolliert. Dadurch soll ein Verzeich
 # Version 5
 
 Es ist möglich, die Qualität der Toilette zu bewerten. 
+
+# Screenshot
+
+![Screenshot Toiletten In Köln](https://github.com/codeforcologne/toiletteninkoeln/raw/master/screenshot.png)
