@@ -12,6 +12,17 @@ Die Version 2 zeigt den Verlauf der Buslinien auf der Karte an. Damit die Linien
 
 Version 3 ermöglicht es darüber hinaus, ausgehend vom aktuellen Standpunkt eine Fussgänger Navigation zu den nächsten Busstationen durchzuführen. Damit wird die Abschätzung für die benötigte Zeit und Strecke vereinfacht. Hierfür wird die Software https://graphhopper.com/index_de.html verwendet.
 
+# Entwurf
+
+![NextBusCologne](https://raw.githubusercontent.com/codeforcologne/FAQ/master/NextBusCologne-Idee.jpg)
+
+# Alternative Namen
+
+Der Name NextBusCologne ist zunächst nur Arbeitstitel. Es kann gerne ein anderer Name gefunden werden. Alternativen:
+
+- Next Bus Stop Cologne
+- ...
+
 # Entwicklungspfad
 
 ## Version 1
