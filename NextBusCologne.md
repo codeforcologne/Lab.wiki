@@ -14,6 +14,7 @@ Version 3 ermöglicht es darüber hinaus, ausgehend vom aktuellen Standpunkt ein
 
 # Links
 
+Interessante Kombination aus Leihfarrad und ÖPNV:
 [Bikesharing und Veloverleihsysteme](http://www.energieschweiz.ch/bikesharing)
 
 # Entwurf
