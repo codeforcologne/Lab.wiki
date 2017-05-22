@@ -1,8 +1,8 @@
-#Status
+# Status
 
 Entwicklung begonnen; Entwicklung ruht
 
-#Idee
+# Idee
 
 Der Kölner Klo Kompass soll das Auffinden der öffentlich zugänglichen Toiletten in Köln erleichtern. Dabei sollen Öffnungszeiten und saisonal verfügbare Toiletten Berücksichtigung finden.
 
