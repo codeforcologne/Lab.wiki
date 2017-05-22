@@ -1,8 +1,8 @@
-#Status
+# Status
 
 Idee 
 
-#Überblick
+# Überblick
 
 Der Open Data Stadtführer ermöglicht es, die Stadt Köln anhand Offener Daten und öffentlicher Verkehrsmittel (Bahn, Bus, Fahrrad) oder zu Fuss zu erkunden. Es handelt sich um eine ortsbezogene Anwendungen, die einladen soll, sich mit oder ohne festes Ziel von POI zu POI zu bewegen und dabei Wissenswertes zu entdecken oder unnützes Wissen zu sammeln. Zwischen einzelnen POIs werden allgemeine Informationen zum Stadtteil/ Grünanlage/ Einwohnerstruktur etc. zur Verfügung gestellt.
 
