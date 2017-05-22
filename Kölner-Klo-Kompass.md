@@ -6,6 +6,10 @@ Entwicklung begonnen; Entwicklung ruht
 
 Der Kölner Klo Kompass soll das Auffinden der öffentlich zugänglichen Toiletten in Köln erleichtern. Dabei sollen Öffnungszeiten und saisonal verfügbare Toiletten Berücksichtigung finden.
 
+Wenn im Browser der aktuelle Ort freigegeben wurde, soll es möglich sein, die nächste Toilette mit Weg und Zeit dorthin zu finden.
+
+Außerdem kann mit Hilfe von Isochronen die Erreichbarkeit von öffentlichen Toiletten im Kölner Stadtgebiet analysiert werden.
+
 # Entwicklung
 
 Eine erste Entwicklung findet sich im Projekt [Toiletten In Köln](https://github.com/codeforcologne/toiletteninkoeln).
