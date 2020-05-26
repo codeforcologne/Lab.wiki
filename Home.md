@@ -11,7 +11,7 @@ Du bist ProgrammiererIn? Schick doch einen [Pull-Request](https://github.com/okf
 
 ## 2. Wann ist das nächste Treffen?
 
-Das nächste Treffen wird immer auf [unserer Meetup-Seite](http://www.meetup.com/de/OKLab-Koln-Meetup/) angekündigt. :date:
+Das nächste Treffen wird immer auf [unserer Gettogether-Seite](https://gettogether.community/codeforcologne/) angekündigt. :date:
 
 ## 3. Code for Germany? Was ist das eigentlich?
 
