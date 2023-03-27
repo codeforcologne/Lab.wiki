@@ -61,7 +61,7 @@ Puh. Eine ganze Menge! :wrench:
 
 ### Weiterführende Links und Tutorials
 
-* [http://schoolofdata.org/handbook](School of Data Handbook): Daten sammeln, bereinigen, transformieren, analysieren und visualisieren
+* [School of Data Handbook](http://schoolofdata.org/handbook): Daten sammeln, bereinigen, transformieren, analysieren und visualisieren
 
 * [awesome-endless-codeforall-list](https://github.com/RobTranquillo/awesome-endless-codeforall-list/blob/master/awesome-endless-codeforall-list): "This list should contain every tool and every communication platform that civic hackers worldwide use to work."
 
